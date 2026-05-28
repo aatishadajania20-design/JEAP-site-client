@@ -1,0 +1,176 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "J.E.A.P — Home" [ref=e4]:
+        - /url: /
+        - generic [ref=e5]: J.E.A.P
+        - generic [ref=e6]: Jeen Eventz & Planners
+      - navigation "Main navigation" [ref=e7]:
+        - link "About" [ref=e8]:
+          - /url: /about
+          - text: About
+        - link "Services" [ref=e9]:
+          - /url: /services
+          - text: Services
+        - link "Clients" [ref=e10]:
+          - /url: /clients
+          - text: Clients
+        - link "Testimonials" [ref=e11]:
+          - /url: /testimonials
+          - text: Testimonials
+        - link "Contact" [ref=e12]:
+          - /url: /contact
+          - text: Contact
+        - link "Book Now" [ref=e14]:
+          - /url: /contact
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e20]: Get In Touch
+      - heading "Begin Your Journey" [level=1] [ref=e21]:
+        - text: Begin Your
+        - text: Journey
+      - paragraph [ref=e22]: Tell us about your event and we'll craft a personalised proposal within 24 hours. Every extraordinary experience begins with a single conversation.
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - generic [ref=e29]: Full Name *
+            - textbox "Full Name *" [ref=e30]:
+              - /placeholder: Your full name
+          - generic [ref=e31]:
+            - generic [ref=e32]: Email Address *
+            - textbox "Email Address *" [ref=e33]:
+              - /placeholder: you@company.com
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: Phone Number
+            - textbox "Phone Number" [ref=e37]:
+              - /placeholder: +91 XXXXX XXXXX
+          - generic [ref=e38]:
+            - generic [ref=e39]: Event Date
+            - textbox "Event Date" [ref=e40]:
+              - /placeholder: DD / MM / YYYY
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - generic [ref=e43]: Event Type *
+            - combobox "Event Type *" [ref=e44]:
+              - option "Select a service" [disabled] [selected]
+              - option "Award Show / Gala Night"
+              - option "Corporate Event / Conference"
+              - option "Celebrity Management"
+              - option "Stage Production"
+              - option "Event Planning"
+              - option "Luxury Décor"
+              - option "Hosting & Coordination"
+              - option "Lighting & Production"
+              - option "Other / Multiple Services"
+          - generic [ref=e45]:
+            - generic [ref=e46]: Budget Range
+            - combobox "Budget Range" [ref=e47]:
+              - option "Select a range" [disabled] [selected]
+              - option "Under ₹5 Lakhs"
+              - option "₹5 – 15 Lakhs"
+              - option "₹15 – 50 Lakhs"
+              - option "₹50 Lakhs – 1 Crore"
+              - option "Above ₹1 Crore"
+              - option "Let's Discuss"
+        - generic [ref=e48]:
+          - generic [ref=e49]: Tell Us About Your Event *
+          - textbox "Tell Us About Your Event *" [ref=e50]:
+            - /placeholder: Share your vision, goals, number of guests, venue preferences, or anything else that will help us craft the perfect proposal...
+        - generic [ref=e51]:
+          - button "Send Your Enquiry" [ref=e52]
+          - paragraph [ref=e53]: We respond within 24 hours, Monday–Saturday.
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - paragraph [ref=e56]: Contact Details
+          - generic [ref=e57]:
+            - link "Email hello@jeenevents.com" [ref=e58]:
+              - /url: mailto:hello@jeenevents.com
+              - img [ref=e60]
+              - generic [ref=e63]:
+                - generic [ref=e64]: Email
+                - generic [ref=e65]: hello@jeenevents.com
+            - link "Phone +91 98290-00000" [ref=e66]:
+              - /url: tel:+919829000000
+              - img [ref=e68]
+              - generic [ref=e70]:
+                - generic [ref=e71]: Phone
+                - generic [ref=e72]: +91 98290-00000
+            - generic [ref=e73]:
+              - img [ref=e75]
+              - generic [ref=e78]:
+                - generic [ref=e79]: Location
+                - generic [ref=e80]: Jaipur, Rajasthan, India
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: Our Promise
+          - paragraph [ref=e84]: “Every enquiry is treated with the same respect we give to the event itself — with full attention, genuine care, and absolute discretion.”
+        - generic [ref=e85]:
+          - paragraph [ref=e86]: Follow Our Work
+          - link "@jeeneventzandplanners" [ref=e87]:
+            - /url: https://www.instagram.com/jeeneventzandplanners
+            - generic [ref=e88]: "@jeeneventzandplanners"
+  - contentinfo [ref=e90]:
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - heading "J.E.A.P" [level=3] [ref=e96]
+            - paragraph [ref=e97]: Jeen Eventz and Planners
+          - paragraph [ref=e98]: Crafting prestigious experiences across award shows, corporate galas, luxury ceremonies, and world-class entertainment events.
+          - generic [ref=e99]:
+            - link "Instagram" [ref=e100]:
+              - /url: https://www.instagram.com/jeeneventzandplanners
+              - img [ref=e101]
+            - link "Facebook" [ref=e105]:
+              - /url: "#"
+              - img [ref=e106]
+            - link "X / Twitter" [ref=e108]:
+              - /url: "#"
+              - img [ref=e109]
+            - link "LinkedIn" [ref=e111]:
+              - /url: "#"
+              - img [ref=e112]
+            - link "YouTube" [ref=e116]:
+              - /url: "#"
+              - img [ref=e117]
+        - generic [ref=e120]:
+          - heading "Navigation" [level=4] [ref=e121]
+          - list [ref=e122]:
+            - listitem [ref=e123]:
+              - link "About" [ref=e124]:
+                - /url: /about
+                - text: About
+            - listitem [ref=e125]:
+              - link "Services" [ref=e126]:
+                - /url: /services
+                - text: Services
+            - listitem [ref=e127]:
+              - link "Clients" [ref=e128]:
+                - /url: /clients
+                - text: Clients
+            - listitem [ref=e129]:
+              - link "Testimonials" [ref=e130]:
+                - /url: /testimonials
+                - text: Testimonials
+            - listitem [ref=e131]:
+              - link "Contact" [ref=e132]:
+                - /url: /contact
+                - text: Contact
+        - generic [ref=e133]:
+          - heading "Get In Touch" [level=4] [ref=e134]
+          - list [ref=e135]:
+            - listitem [ref=e136]:
+              - img [ref=e137]
+              - generic [ref=e140]: hello@jeenevents.com
+            - listitem [ref=e141]:
+              - img [ref=e142]
+              - generic [ref=e144]: +91 98290-00000
+            - listitem [ref=e145]:
+              - img [ref=e146]
+              - generic [ref=e149]: Jaipur, Rajasthan, India
+      - generic [ref=e151]:
+        - paragraph [ref=e152]: © 2026 J.E.A.P — Jeen Eventz and Planners. All rights reserved.
+        - paragraph [ref=e153]: “Crafting Prestigious Experiences”
+  - button "Open Next.js Dev Tools" [ref=e159] [cursor=pointer]:
+    - img [ref=e160]

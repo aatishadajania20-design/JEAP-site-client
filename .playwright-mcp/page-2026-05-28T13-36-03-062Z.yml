@@ -1,0 +1,279 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "J.E.A.P — Home" [ref=e4]:
+        - /url: /
+        - generic [ref=e5]: J.E.A.P
+        - generic [ref=e6]: Jeen Eventz & Planners
+      - navigation "Main navigation" [ref=e7]:
+        - link "About" [ref=e8]:
+          - /url: /about
+          - text: About
+        - link "Services" [ref=e9]:
+          - /url: /services
+          - text: Services
+        - link "Clients" [ref=e10]:
+          - /url: /clients
+          - text: Clients
+        - link "Testimonials" [ref=e11]:
+          - /url: /testimonials
+          - text: Testimonials
+        - link "Contact" [ref=e12]:
+          - /url: /contact
+          - text: Contact
+        - link "Book Now" [ref=e13]:
+          - /url: /contact
+  - region "Hero" [ref=e14]:
+    - generic [ref=e17]:
+      - generic [ref=e20]:
+        - img [ref=e21]
+        - text: Premium Event Management
+        - img [ref=e24]
+      - heading "JEEN EVENTZ" [level=1] [ref=e29]:
+        - generic [ref=e30]: JEEN
+        - generic [ref=e31]: EVENTZ
+      - generic [ref=e34]: "& PLANNERS"
+      - paragraph [ref=e36]: “Crafting Prestigious Experiences”
+      - generic [ref=e37]:
+        - button "Explore Our Services" [ref=e38]: Explore Our Services
+        - button "Book a Consultation" [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: 200+
+          - generic [ref=e45]: Events
+        - generic [ref=e46]:
+          - generic [ref=e47]: 50+
+          - generic [ref=e48]: Awards
+        - generic [ref=e49]:
+          - generic [ref=e50]: 10+
+          - generic [ref=e51]: Years
+        - generic [ref=e52]:
+          - generic [ref=e53]: 100%
+          - generic [ref=e54]: Premium
+    - button "Scroll down" [ref=e55]:
+      - generic [ref=e56]: Scroll
+      - img [ref=e57]
+  - generic [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e65]: About J.E.A.P
+      - heading "We don't simply plan events. We architect memories." [level=2] [ref=e66]
+      - paragraph [ref=e67]: "Jeen Eventz and Planners was founded with a singular obsession: to transform every event into an extraordinary experience. From intimate luxury galas to grand international award ceremonies, every detail we touch is elevated to art."
+      - paragraph [ref=e68]: We combine meticulous precision with bold creative vision — the result is an experience your guests will carry with them long after the final curtain falls.
+      - link "Our Story" [ref=e69]:
+        - /url: /about
+        - generic [ref=e70]: Our Story
+    - generic [ref=e73]:
+      - generic [ref=e74]:
+        - generic [ref=e75]: 200+
+        - generic [ref=e76]: Events Produced
+      - generic [ref=e77]:
+        - generic [ref=e78]: 50+
+        - generic [ref=e79]: Industry Awards
+      - generic [ref=e80]:
+        - generic [ref=e81]: 10+
+        - generic [ref=e82]: Years of Excellence
+      - generic [ref=e83]:
+        - generic [ref=e84]: 100%
+        - generic [ref=e85]: Client Satisfaction
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - paragraph [ref=e91]: What We Create
+        - heading "Experiences Crafted for the Extraordinary" [level=2] [ref=e92]:
+          - text: Experiences Crafted
+          - text: for the Extraordinary
+      - link "All Services" [ref=e93]:
+        - /url: /services
+        - generic [ref=e94]: All Services
+    - generic [ref=e96]:
+      - generic [ref=e97]:
+        - img [ref=e100]
+        - heading "Award Shows" [level=3] [ref=e106]
+        - paragraph [ref=e107]: Gold-standard ceremonies that celebrate excellence with cinematic grandeur and meticulous production.
+      - generic [ref=e108]:
+        - img [ref=e111]
+        - heading "Corporate Events" [level=3] [ref=e115]
+        - paragraph [ref=e116]: From global conferences to intimate leadership summits — professional events that inspire and connect.
+      - generic [ref=e117]:
+        - img [ref=e120]
+        - heading "Stage Production" [level=3] [ref=e122]
+        - paragraph [ref=e123]: World-class stage productions with cutting-edge AV, seamless choreography, and cinematic storytelling.
+      - generic [ref=e124]:
+        - img [ref=e127]
+        - heading "Luxury Décor" [level=3] [ref=e130]
+        - paragraph [ref=e131]: Bespoke design that transforms any venue into a breathtaking world of unparalleled elegance.
+  - generic [ref=e132]:
+    - generic [ref=e135]:
+      - paragraph [ref=e136]: Trusted By
+      - heading "Industry Leaders" [level=2] [ref=e137]
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]: Apno Ka Bima
+        - generic [ref=e142]: ✦
+      - generic [ref=e143]:
+        - generic [ref=e144]: Jaipur Homes
+        - generic [ref=e145]: ✦
+      - generic [ref=e146]:
+        - generic [ref=e147]: Bodytec
+        - generic [ref=e148]: ✦
+      - generic [ref=e149]:
+        - generic [ref=e150]: Kezza
+        - generic [ref=e151]: ✦
+      - generic [ref=e152]:
+        - generic [ref=e153]: ICC Design
+        - generic [ref=e154]: ✦
+      - generic [ref=e155]:
+        - generic [ref=e156]: ISI
+        - generic [ref=e157]: ✦
+      - generic [ref=e158]:
+        - generic [ref=e159]: SRK Hospital
+        - generic [ref=e160]: ✦
+      - generic [ref=e161]:
+        - generic [ref=e162]: Jaipur Green Developers
+        - generic [ref=e163]: ✦
+      - generic [ref=e164]:
+        - generic [ref=e165]: Apno Ka Bima
+        - generic [ref=e166]: ✦
+      - generic [ref=e167]:
+        - generic [ref=e168]: Jaipur Homes
+        - generic [ref=e169]: ✦
+      - generic [ref=e170]:
+        - generic [ref=e171]: Bodytec
+        - generic [ref=e172]: ✦
+      - generic [ref=e173]:
+        - generic [ref=e174]: Kezza
+        - generic [ref=e175]: ✦
+      - generic [ref=e176]:
+        - generic [ref=e177]: ICC Design
+        - generic [ref=e178]: ✦
+      - generic [ref=e179]:
+        - generic [ref=e180]: ISI
+        - generic [ref=e181]: ✦
+      - generic [ref=e182]:
+        - generic [ref=e183]: SRK Hospital
+        - generic [ref=e184]: ✦
+      - generic [ref=e185]:
+        - generic [ref=e186]: Jaipur Green Developers
+        - generic [ref=e187]: ✦
+    - generic [ref=e189]:
+      - generic [ref=e190]:
+        - generic [ref=e191]: Jaipur Green Developers
+        - generic [ref=e192]: ✦
+      - generic [ref=e193]:
+        - generic [ref=e194]: SRK Hospital
+        - generic [ref=e195]: ✦
+      - generic [ref=e196]:
+        - generic [ref=e197]: ISI
+        - generic [ref=e198]: ✦
+      - generic [ref=e199]:
+        - generic [ref=e200]: ICC Design
+        - generic [ref=e201]: ✦
+      - generic [ref=e202]:
+        - generic [ref=e203]: Kezza
+        - generic [ref=e204]: ✦
+      - generic [ref=e205]:
+        - generic [ref=e206]: Bodytec
+        - generic [ref=e207]: ✦
+      - generic [ref=e208]:
+        - generic [ref=e209]: Jaipur Homes
+        - generic [ref=e210]: ✦
+      - generic [ref=e211]:
+        - generic [ref=e212]: Apno Ka Bima
+        - generic [ref=e213]: ✦
+      - generic [ref=e214]:
+        - generic [ref=e215]: Jaipur Green Developers
+        - generic [ref=e216]: ✦
+      - generic [ref=e217]:
+        - generic [ref=e218]: SRK Hospital
+        - generic [ref=e219]: ✦
+      - generic [ref=e220]:
+        - generic [ref=e221]: ISI
+        - generic [ref=e222]: ✦
+      - generic [ref=e223]:
+        - generic [ref=e224]: ICC Design
+        - generic [ref=e225]: ✦
+      - generic [ref=e226]:
+        - generic [ref=e227]: Kezza
+        - generic [ref=e228]: ✦
+      - generic [ref=e229]:
+        - generic [ref=e230]: Bodytec
+        - generic [ref=e231]: ✦
+      - generic [ref=e232]:
+        - generic [ref=e233]: Jaipur Homes
+        - generic [ref=e234]: ✦
+      - generic [ref=e235]:
+        - generic [ref=e236]: Apno Ka Bima
+        - generic [ref=e237]: ✦
+  - generic [ref=e242]:
+    - generic [ref=e245]: Begin Your Journey
+    - heading "Ready to Create Something Extraordinary?" [level=2] [ref=e247]
+    - paragraph [ref=e248]: Let's bring your vision to life. From initial concept to flawless execution, we handle every detail so you can savour every moment.
+    - generic [ref=e249]:
+      - link "Book a Consultation" [ref=e250]:
+        - /url: /contact
+      - link "View Our Services" [ref=e251]:
+        - /url: /services
+  - contentinfo [ref=e252]:
+    - generic [ref=e254]:
+      - generic [ref=e255]:
+        - generic [ref=e256]:
+          - generic [ref=e257]:
+            - heading "J.E.A.P" [level=3] [ref=e258]
+            - paragraph [ref=e259]: Jeen Eventz and Planners
+          - paragraph [ref=e260]: Crafting prestigious experiences across award shows, corporate galas, luxury ceremonies, and world-class entertainment events.
+          - generic [ref=e261]:
+            - link "Instagram" [ref=e262]:
+              - /url: https://www.instagram.com/jeeneventzandplanners
+              - img [ref=e263]
+            - link "Facebook" [ref=e267]:
+              - /url: "#"
+              - img [ref=e268]
+            - link "X / Twitter" [ref=e270]:
+              - /url: "#"
+              - img [ref=e271]
+            - link "LinkedIn" [ref=e273]:
+              - /url: "#"
+              - img [ref=e274]
+            - link "YouTube" [ref=e278]:
+              - /url: "#"
+              - img [ref=e279]
+        - generic [ref=e282]:
+          - heading "Navigation" [level=4] [ref=e283]
+          - list [ref=e284]:
+            - listitem [ref=e285]:
+              - link "About" [ref=e286]:
+                - /url: /about
+                - text: About
+            - listitem [ref=e287]:
+              - link "Services" [ref=e288]:
+                - /url: /services
+                - text: Services
+            - listitem [ref=e289]:
+              - link "Clients" [ref=e290]:
+                - /url: /clients
+                - text: Clients
+            - listitem [ref=e291]:
+              - link "Testimonials" [ref=e292]:
+                - /url: /testimonials
+                - text: Testimonials
+            - listitem [ref=e293]:
+              - link "Contact" [ref=e294]:
+                - /url: /contact
+                - text: Contact
+        - generic [ref=e295]:
+          - heading "Get In Touch" [level=4] [ref=e296]
+          - list [ref=e297]:
+            - listitem [ref=e298]:
+              - img [ref=e299]
+              - generic [ref=e302]: hello@jeenevents.com
+            - listitem [ref=e303]:
+              - img [ref=e304]
+              - generic [ref=e306]: +91 98290-00000
+            - listitem [ref=e307]:
+              - img [ref=e308]
+              - generic [ref=e311]: Jaipur, Rajasthan, India
+      - generic [ref=e313]:
+        - paragraph [ref=e314]: © 2026 J.E.A.P — Jeen Eventz and Planners. All rights reserved.
+        - paragraph [ref=e315]: “Crafting Prestigious Experiences”
+  - button "Open Next.js Dev Tools" [ref=e321] [cursor=pointer]:
+    - img [ref=e322]

@@ -1,0 +1,150 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "J.E.A.P — Home" [ref=e4]:
+        - /url: /
+        - generic [ref=e5]: J.E.A.P
+        - generic [ref=e6]: Jeen Eventz & Planners
+      - navigation "Main navigation" [ref=e7]:
+        - link "About" [ref=e8]:
+          - /url: /about
+          - text: About
+        - link "Services" [ref=e9]:
+          - /url: /services
+          - text: Services
+        - link "Clients" [ref=e10]:
+          - /url: /clients
+          - text: Clients
+        - link "Testimonials" [ref=e11]:
+          - /url: /testimonials
+          - text: Testimonials
+        - link "Contact" [ref=e13]:
+          - /url: /contact
+          - text: Contact
+        - link "Book Now" [ref=e14]:
+          - /url: /contact
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e20]: Client Voices
+      - heading "What Our Clients Say" [level=1] [ref=e21]:
+        - text: What Our
+        - text: Clients Say
+      - paragraph [ref=e22]: The measure of our success is not just the events we create — it's the words of those who experienced them.
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e30]: “
+        - paragraph [ref=e31]: J.E.A.P transformed our annual gala into an experience that exceeded every expectation. The attention to detail, the seamless execution, and the sheer elegance they brought to every element was absolutely extraordinary. Truly the gold standard in event management.
+        - generic [ref=e32]:
+          - generic [ref=e34]: R
+          - generic [ref=e35]:
+            - generic [ref=e36]: Rajesh Kumar
+            - generic [ref=e37]: Managing Director — Apno Ka Bima
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - button "Go to testimonial 1" [ref=e40]
+          - button "Go to testimonial 2" [ref=e41]
+          - button "Go to testimonial 3" [ref=e42]
+          - button "Go to testimonial 4" [ref=e43]
+          - button "Go to testimonial 5" [ref=e44]
+        - generic [ref=e45]:
+          - button "Previous testimonial" [ref=e46]:
+            - img [ref=e47]
+          - button "Next testimonial" [ref=e49]:
+            - img [ref=e50]
+    - generic [ref=e53]:
+      - paragraph [ref=e54]: All Testimonials
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - paragraph [ref=e57]: “J.E.A.P transformed our annual gala into an experience that exceeded every expectation. The attention to detail, the seamless execution, and…”
+          - generic [ref=e58]:
+            - generic [ref=e59]: Rajesh Kumar
+            - generic [ref=e60]: Apno Ka Bima
+        - generic [ref=e61]:
+          - paragraph [ref=e62]: “From the very first consultation to the final curtain call, the JEAP team delivered a world-class corporate event that left our clients and …”
+          - generic [ref=e63]:
+            - generic [ref=e64]: Priya Sharma
+            - generic [ref=e65]: Jaipur Homes
+        - generic [ref=e66]:
+          - paragraph [ref=e67]: “The celebrity management expertise that J.E.A.P brought to our product launch was unmatched. Every detail — from talent coordination to hosp…”
+          - generic [ref=e68]:
+            - generic [ref=e69]: Ankit Gupta
+            - generic [ref=e70]: Bodytec
+        - generic [ref=e71]:
+          - paragraph [ref=e72]: “The stage production for our design awards ceremony was absolutely cinematic. Every moment felt intentional, every element premium, every tr…”
+          - generic [ref=e73]:
+            - generic [ref=e74]: Meena Joshi
+            - generic [ref=e75]: ICC Design
+        - generic [ref=e76]:
+          - paragraph [ref=e77]: “Professional, creative, and completely dedicated to excellence. Working with J.E.A.P for our hospital's annual gala set a new standard for w…”
+          - generic [ref=e78]:
+            - generic [ref=e79]: Dr. Anil Verma
+            - generic [ref=e80]: SRK Hospital
+    - generic [ref=e82]:
+      - heading "Your Story, Next" [level=2] [ref=e83]
+      - paragraph [ref=e84]: Join the growing list of clients who trusted J.E.A.P with their most important moments — and were never disappointed.
+      - link "Book a Consultation" [ref=e85]:
+        - /url: /contact
+  - contentinfo [ref=e86]:
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - heading "J.E.A.P" [level=3] [ref=e92]
+            - paragraph [ref=e93]: Jeen Eventz and Planners
+          - paragraph [ref=e94]: Crafting prestigious experiences across award shows, corporate galas, luxury ceremonies, and world-class entertainment events.
+          - generic [ref=e95]:
+            - link "Instagram" [ref=e96]:
+              - /url: https://www.instagram.com/jeeneventzandplanners
+              - img [ref=e97]
+            - link "Facebook" [ref=e101]:
+              - /url: "#"
+              - img [ref=e102]
+            - link "X / Twitter" [ref=e104]:
+              - /url: "#"
+              - img [ref=e105]
+            - link "LinkedIn" [ref=e107]:
+              - /url: "#"
+              - img [ref=e108]
+            - link "YouTube" [ref=e112]:
+              - /url: "#"
+              - img [ref=e113]
+        - generic [ref=e116]:
+          - heading "Navigation" [level=4] [ref=e117]
+          - list [ref=e118]:
+            - listitem [ref=e119]:
+              - link "About" [ref=e120]:
+                - /url: /about
+                - text: About
+            - listitem [ref=e121]:
+              - link "Services" [ref=e122]:
+                - /url: /services
+                - text: Services
+            - listitem [ref=e123]:
+              - link "Clients" [ref=e124]:
+                - /url: /clients
+                - text: Clients
+            - listitem [ref=e125]:
+              - link "Testimonials" [ref=e126]:
+                - /url: /testimonials
+                - text: Testimonials
+            - listitem [ref=e127]:
+              - link "Contact" [ref=e128]:
+                - /url: /contact
+                - text: Contact
+        - generic [ref=e129]:
+          - heading "Get In Touch" [level=4] [ref=e130]
+          - list [ref=e131]:
+            - listitem [ref=e132]:
+              - img [ref=e133]
+              - generic [ref=e136]: hello@jeenevents.com
+            - listitem [ref=e137]:
+              - img [ref=e138]
+              - generic [ref=e140]: +91 98290-00000
+            - listitem [ref=e141]:
+              - img [ref=e142]
+              - generic [ref=e145]: Jaipur, Rajasthan, India
+      - generic [ref=e147]:
+        - paragraph [ref=e148]: © 2026 J.E.A.P — Jeen Eventz and Planners. All rights reserved.
+        - paragraph [ref=e149]: “Crafting Prestigious Experiences”
+  - button "Open Next.js Dev Tools" [ref=e155] [cursor=pointer]:
+    - img [ref=e156]

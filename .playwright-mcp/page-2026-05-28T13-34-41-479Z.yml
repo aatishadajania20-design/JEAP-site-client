@@ -1,0 +1,180 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "J.E.A.P — Home" [ref=e4]:
+        - /url: /
+        - generic [ref=e5]: J.E.A.P
+        - generic [ref=e6]: Jeen Eventz & Planners
+      - navigation "Main navigation" [ref=e7]:
+        - link "About" [ref=e8]:
+          - /url: /about
+          - text: About
+        - link "Services" [ref=e9]:
+          - /url: /services
+          - text: Services
+        - link "Clients" [ref=e11]:
+          - /url: /clients
+          - text: Clients
+        - link "Testimonials" [ref=e12]:
+          - /url: /testimonials
+          - text: Testimonials
+        - link "Contact" [ref=e13]:
+          - /url: /contact
+          - text: Contact
+        - link "Book Now" [ref=e14]:
+          - /url: /contact
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e20]: What We Offer
+      - heading "Our Services" [level=1] [ref=e21]
+      - paragraph [ref=e22]: Every service we offer is executed with the same obsessive attention to detail that has made J.E.A.P the gold standard in luxury event management.
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e30]: "01"
+        - img [ref=e31]
+        - heading "Award Shows" [level=3] [ref=e37]
+        - paragraph [ref=e38]: Prestige. Glamour. Excellence.
+        - paragraph [ref=e39]: Gold-standard award ceremonies that celebrate achievement with cinematic grandeur. We design every element — from stage architecture to live production — to create moments that live in memory.
+        - generic [ref=e40]:
+          - generic [ref=e41]: Stage Design
+          - generic [ref=e42]: Live Production
+          - generic [ref=e43]: Entertainment
+      - generic [ref=e44]:
+        - generic [ref=e47]: "02"
+        - img [ref=e48]
+        - heading "Corporate Events" [level=3] [ref=e52]
+        - paragraph [ref=e53]: Professional. Impactful. Memorable.
+        - paragraph [ref=e54]: From global conferences to annual leadership summits, we craft corporate events that inspire, connect, and leave lasting impressions on every attendee.
+        - generic [ref=e55]:
+          - generic [ref=e56]: Conferences
+          - generic [ref=e57]: Product Launches
+          - generic [ref=e58]: Galas
+      - generic [ref=e59]:
+        - generic [ref=e62]: "03"
+        - img [ref=e63]
+        - heading "Celebrity Management" [level=3] [ref=e65]
+        - paragraph [ref=e66]: Seamless talent coordination.
+        - paragraph [ref=e67]: Expert management of celebrity appearances, hospitality, and rider coordination. We ensure every moment reflects the stature of your talent and the prestige of your event.
+        - generic [ref=e68]:
+          - generic [ref=e69]: Talent Booking
+          - generic [ref=e70]: Hospitality
+          - generic [ref=e71]: Coordination
+      - generic [ref=e72]:
+        - generic [ref=e75]: "04"
+        - img [ref=e76]
+        - heading "Stage Production" [level=3] [ref=e78]
+        - paragraph [ref=e79]: Cinematic precision, every time.
+        - paragraph [ref=e80]: World-class stage productions powered by cutting-edge AV technology, seamless choreography, and a production team with decades of combined experience.
+        - generic [ref=e81]:
+          - generic [ref=e82]: AV & Visuals
+          - generic [ref=e83]: Choreography
+          - generic [ref=e84]: Technical Direction
+      - generic [ref=e85]:
+        - generic [ref=e88]: "05"
+        - img [ref=e89]
+        - heading "Event Planning" [level=3] [ref=e91]
+        - paragraph [ref=e92]: End-to-end excellence.
+        - paragraph [ref=e93]: Comprehensive event planning from initial concept to final execution. We manage every detail — logistics, timelines, vendors — so you can focus on what matters most.
+        - generic [ref=e94]:
+          - generic [ref=e95]: Concept Design
+          - generic [ref=e96]: Logistics
+          - generic [ref=e97]: Vendor Management
+      - generic [ref=e98]:
+        - generic [ref=e101]: "06"
+        - img [ref=e102]
+        - heading "Luxury Décor" [level=3] [ref=e105]
+        - paragraph [ref=e106]: Spaces transformed into worlds.
+        - paragraph [ref=e107]: Bespoke décor design that transforms any venue into a breathtaking environment. Every element — floral, fabric, lighting — is curated for maximum visual impact.
+        - generic [ref=e108]:
+          - generic [ref=e109]: Floral Design
+          - generic [ref=e110]: Custom Styling
+          - generic [ref=e111]: Thematic Decor
+      - generic [ref=e112]:
+        - generic [ref=e115]: "07"
+        - img [ref=e116]
+        - heading "Hosting & Coordination" [level=3] [ref=e119]
+        - paragraph [ref=e120]: Seamless moments, perfect flow.
+        - paragraph [ref=e121]: Professional hosts and event coordinators who ensure your event flows with grace, energy, and effortless precision — from opening ceremonies to closing acts.
+        - generic [ref=e122]:
+          - generic [ref=e123]: Emcee Services
+          - generic [ref=e124]: Script Writing
+          - generic [ref=e125]: Live Coordination
+      - generic [ref=e126]:
+        - generic [ref=e129]: "08"
+        - img [ref=e130]
+        - heading "Lighting & Production" [level=3] [ref=e132]
+        - paragraph [ref=e133]: Atmosphere, crafted with light.
+        - paragraph [ref=e134]: Architectural lighting design and technical production that sets the perfect mood. From intimate ambient settings to large-scale dramatic lighting narratives.
+        - generic [ref=e135]:
+          - generic [ref=e136]: LED Systems
+          - generic [ref=e137]: Atmospheric Design
+          - generic [ref=e138]: Technical Setup
+    - generic [ref=e140]:
+      - heading "Have a vision in mind?" [level=2] [ref=e141]
+      - paragraph [ref=e142]: Tell us about your event and we'll craft the perfect proposal for you.
+      - link "Get a Proposal" [ref=e143]:
+        - /url: /contact
+  - contentinfo [ref=e144]:
+    - generic [ref=e146]:
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - generic [ref=e149]:
+            - heading "J.E.A.P" [level=3] [ref=e150]
+            - paragraph [ref=e151]: Jeen Eventz and Planners
+          - paragraph [ref=e152]: Crafting prestigious experiences across award shows, corporate galas, luxury ceremonies, and world-class entertainment events.
+          - generic [ref=e153]:
+            - link "Instagram" [ref=e154]:
+              - /url: https://www.instagram.com/jeeneventzandplanners
+              - img [ref=e155]
+            - link "Facebook" [ref=e159]:
+              - /url: "#"
+              - img [ref=e160]
+            - link "X / Twitter" [ref=e162]:
+              - /url: "#"
+              - img [ref=e163]
+            - link "LinkedIn" [ref=e165]:
+              - /url: "#"
+              - img [ref=e166]
+            - link "YouTube" [ref=e170]:
+              - /url: "#"
+              - img [ref=e171]
+        - generic [ref=e174]:
+          - heading "Navigation" [level=4] [ref=e175]
+          - list [ref=e176]:
+            - listitem [ref=e177]:
+              - link "About" [ref=e178]:
+                - /url: /about
+                - text: About
+            - listitem [ref=e179]:
+              - link "Services" [ref=e180]:
+                - /url: /services
+                - text: Services
+            - listitem [ref=e181]:
+              - link "Clients" [ref=e182]:
+                - /url: /clients
+                - text: Clients
+            - listitem [ref=e183]:
+              - link "Testimonials" [ref=e184]:
+                - /url: /testimonials
+                - text: Testimonials
+            - listitem [ref=e185]:
+              - link "Contact" [ref=e186]:
+                - /url: /contact
+                - text: Contact
+        - generic [ref=e187]:
+          - heading "Get In Touch" [level=4] [ref=e188]
+          - list [ref=e189]:
+            - listitem [ref=e190]:
+              - img [ref=e191]
+              - generic [ref=e194]: hello@jeenevents.com
+            - listitem [ref=e195]:
+              - img [ref=e196]
+              - generic [ref=e198]: +91 98290-00000
+            - listitem [ref=e199]:
+              - img [ref=e200]
+              - generic [ref=e203]: Jaipur, Rajasthan, India
+      - generic [ref=e205]:
+        - paragraph [ref=e206]: © 2026 J.E.A.P — Jeen Eventz and Planners. All rights reserved.
+        - paragraph [ref=e207]: “Crafting Prestigious Experiences”
+  - button "Open Next.js Dev Tools" [ref=e213] [cursor=pointer]:
+    - img [ref=e214]

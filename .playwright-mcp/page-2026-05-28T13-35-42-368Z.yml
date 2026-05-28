@@ -1,0 +1,243 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "J.E.A.P — Home" [ref=e4]:
+        - /url: /
+        - generic [ref=e5]: J.E.A.P
+        - generic [ref=e6]: Jeen Eventz & Planners
+      - navigation "Main navigation" [ref=e7]:
+        - link "About" [ref=e8]:
+          - /url: /about
+          - text: About
+        - link "Services" [ref=e9]:
+          - /url: /services
+          - text: Services
+        - link "Clients" [ref=e10]:
+          - /url: /clients
+          - text: Clients
+        - link "Testimonials" [ref=e12]:
+          - /url: /testimonials
+          - text: Testimonials
+        - link "Contact" [ref=e13]:
+          - /url: /contact
+          - text: Contact
+        - link "Book Now" [ref=e14]:
+          - /url: /contact
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e20]: Collaborations
+      - heading "Trusted Collaborations" [level=1] [ref=e21]:
+        - text: Trusted
+        - text: Collaborations
+      - paragraph [ref=e22]: Partners who chose excellence. Industry leaders who trust J.E.A.P to deliver extraordinary experiences for their most important occasions.
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]: Apno Ka Bima
+          - generic [ref=e29]: ✦
+        - generic [ref=e30]:
+          - generic [ref=e31]: Jaipur Homes
+          - generic [ref=e32]: ✦
+        - generic [ref=e33]:
+          - generic [ref=e34]: Bodytec
+          - generic [ref=e35]: ✦
+        - generic [ref=e36]:
+          - generic [ref=e37]: Kezza
+          - generic [ref=e38]: ✦
+        - generic [ref=e39]:
+          - generic [ref=e40]: ICC Design
+          - generic [ref=e41]: ✦
+        - generic [ref=e42]:
+          - generic [ref=e43]: ISI
+          - generic [ref=e44]: ✦
+        - generic [ref=e45]:
+          - generic [ref=e46]: SRK Hospital
+          - generic [ref=e47]: ✦
+        - generic [ref=e48]:
+          - generic [ref=e49]: Jaipur Green Developers
+          - generic [ref=e50]: ✦
+        - generic [ref=e51]:
+          - generic [ref=e52]: Apno Ka Bima
+          - generic [ref=e53]: ✦
+        - generic [ref=e54]:
+          - generic [ref=e55]: Jaipur Homes
+          - generic [ref=e56]: ✦
+        - generic [ref=e57]:
+          - generic [ref=e58]: Bodytec
+          - generic [ref=e59]: ✦
+        - generic [ref=e60]:
+          - generic [ref=e61]: Kezza
+          - generic [ref=e62]: ✦
+        - generic [ref=e63]:
+          - generic [ref=e64]: ICC Design
+          - generic [ref=e65]: ✦
+        - generic [ref=e66]:
+          - generic [ref=e67]: ISI
+          - generic [ref=e68]: ✦
+        - generic [ref=e69]:
+          - generic [ref=e70]: SRK Hospital
+          - generic [ref=e71]: ✦
+        - generic [ref=e72]:
+          - generic [ref=e73]: Jaipur Green Developers
+          - generic [ref=e74]: ✦
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e78]: Jaipur Green Developers
+          - generic [ref=e79]: ✦
+        - generic [ref=e80]:
+          - generic [ref=e81]: SRK Hospital
+          - generic [ref=e82]: ✦
+        - generic [ref=e83]:
+          - generic [ref=e84]: ISI
+          - generic [ref=e85]: ✦
+        - generic [ref=e86]:
+          - generic [ref=e87]: ICC Design
+          - generic [ref=e88]: ✦
+        - generic [ref=e89]:
+          - generic [ref=e90]: Kezza
+          - generic [ref=e91]: ✦
+        - generic [ref=e92]:
+          - generic [ref=e93]: Bodytec
+          - generic [ref=e94]: ✦
+        - generic [ref=e95]:
+          - generic [ref=e96]: Jaipur Homes
+          - generic [ref=e97]: ✦
+        - generic [ref=e98]:
+          - generic [ref=e99]: Apno Ka Bima
+          - generic [ref=e100]: ✦
+        - generic [ref=e101]:
+          - generic [ref=e102]: Jaipur Green Developers
+          - generic [ref=e103]: ✦
+        - generic [ref=e104]:
+          - generic [ref=e105]: SRK Hospital
+          - generic [ref=e106]: ✦
+        - generic [ref=e107]:
+          - generic [ref=e108]: ISI
+          - generic [ref=e109]: ✦
+        - generic [ref=e110]:
+          - generic [ref=e111]: ICC Design
+          - generic [ref=e112]: ✦
+        - generic [ref=e113]:
+          - generic [ref=e114]: Kezza
+          - generic [ref=e115]: ✦
+        - generic [ref=e116]:
+          - generic [ref=e117]: Bodytec
+          - generic [ref=e118]: ✦
+        - generic [ref=e119]:
+          - generic [ref=e120]: Jaipur Homes
+          - generic [ref=e121]: ✦
+        - generic [ref=e122]:
+          - generic [ref=e123]: Apno Ka Bima
+          - generic [ref=e124]: ✦
+    - generic [ref=e126]:
+      - paragraph [ref=e127]: Our Partners
+      - generic [ref=e128]:
+        - generic [ref=e129]:
+          - generic [ref=e131]: A
+          - generic [ref=e132]: Insurance & Finance
+          - heading "Apno Ka Bima" [level=3] [ref=e133]
+          - paragraph [ref=e134]: A trusted insurance provider committed to financial security and peace of mind across Rajasthan.
+        - generic [ref=e135]:
+          - generic [ref=e137]: J
+          - generic [ref=e138]: Real Estate
+          - heading "Jaipur Homes" [level=3] [ref=e139]
+          - paragraph [ref=e140]: Premium residential developments redefining luxury living and modern architecture in Jaipur.
+        - generic [ref=e141]:
+          - generic [ref=e143]: B
+          - generic [ref=e144]: Fitness & Wellness
+          - heading "Bodytec" [level=3] [ref=e145]
+          - paragraph [ref=e146]: Innovative fitness technology bringing next-generation wellness and EMS training experiences.
+        - generic [ref=e147]:
+          - generic [ref=e149]: K
+          - generic [ref=e150]: Retail
+          - heading "Kezza" [level=3] [ref=e151]
+          - paragraph [ref=e152]: Contemporary retail experiences curated with a focus on quality, design, and lifestyle.
+        - generic [ref=e153]:
+          - generic [ref=e155]: I
+          - generic [ref=e156]: Interior Design
+          - heading "ICC Design" [level=3] [ref=e157]
+          - paragraph [ref=e158]: Award-winning interior design studio transforming residential and commercial spaces.
+        - generic [ref=e159]:
+          - generic [ref=e161]: I
+          - generic [ref=e162]: Industry & Manufacturing
+          - heading "ISI" [level=3] [ref=e163]
+          - paragraph [ref=e164]: Industrial excellence and innovation driving growth and efficiency across multiple sectors.
+        - generic [ref=e165]:
+          - generic [ref=e167]: S
+          - generic [ref=e168]: Healthcare
+          - heading "SRK Hospital" [level=3] [ref=e169]
+          - paragraph [ref=e170]: Advanced multi-specialty healthcare facility committed to clinical excellence and patient care.
+        - generic [ref=e171]:
+          - generic [ref=e173]: J
+          - generic [ref=e174]: Sustainable Real Estate
+          - heading "Jaipur Green Developers" [level=3] [ref=e175]
+          - paragraph [ref=e176]: Sustainable, eco-conscious real estate development creating greener communities for tomorrow.
+    - generic [ref=e178]:
+      - heading "Join Our Circle of Excellence" [level=2] [ref=e179]
+      - paragraph [ref=e180]: Partner with J.E.A.P for your next milestone event and experience the gold standard of event management firsthand.
+      - link "Start a Conversation" [ref=e181]:
+        - /url: /contact
+  - contentinfo [ref=e182]:
+    - generic [ref=e184]:
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - heading "J.E.A.P" [level=3] [ref=e188]
+            - paragraph [ref=e189]: Jeen Eventz and Planners
+          - paragraph [ref=e190]: Crafting prestigious experiences across award shows, corporate galas, luxury ceremonies, and world-class entertainment events.
+          - generic [ref=e191]:
+            - link "Instagram" [ref=e192]:
+              - /url: https://www.instagram.com/jeeneventzandplanners
+              - img [ref=e193]
+            - link "Facebook" [ref=e197]:
+              - /url: "#"
+              - img [ref=e198]
+            - link "X / Twitter" [ref=e200]:
+              - /url: "#"
+              - img [ref=e201]
+            - link "LinkedIn" [ref=e203]:
+              - /url: "#"
+              - img [ref=e204]
+            - link "YouTube" [ref=e208]:
+              - /url: "#"
+              - img [ref=e209]
+        - generic [ref=e212]:
+          - heading "Navigation" [level=4] [ref=e213]
+          - list [ref=e214]:
+            - listitem [ref=e215]:
+              - link "About" [ref=e216]:
+                - /url: /about
+                - text: About
+            - listitem [ref=e217]:
+              - link "Services" [ref=e218]:
+                - /url: /services
+                - text: Services
+            - listitem [ref=e219]:
+              - link "Clients" [ref=e220]:
+                - /url: /clients
+                - text: Clients
+            - listitem [ref=e221]:
+              - link "Testimonials" [ref=e222]:
+                - /url: /testimonials
+                - text: Testimonials
+            - listitem [ref=e223]:
+              - link "Contact" [ref=e224]:
+                - /url: /contact
+                - text: Contact
+        - generic [ref=e225]:
+          - heading "Get In Touch" [level=4] [ref=e226]
+          - list [ref=e227]:
+            - listitem [ref=e228]:
+              - img [ref=e229]
+              - generic [ref=e232]: hello@jeenevents.com
+            - listitem [ref=e233]:
+              - img [ref=e234]
+              - generic [ref=e236]: +91 98290-00000
+            - listitem [ref=e237]:
+              - img [ref=e238]
+              - generic [ref=e241]: Jaipur, Rajasthan, India
+      - generic [ref=e243]:
+        - paragraph [ref=e244]: © 2026 J.E.A.P — Jeen Eventz and Planners. All rights reserved.
+        - paragraph [ref=e245]: “Crafting Prestigious Experiences”
+  - button "Open Next.js Dev Tools" [ref=e251] [cursor=pointer]:
+    - img [ref=e252]

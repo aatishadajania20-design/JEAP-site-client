@@ -1,0 +1,165 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "J.E.A.P — Home" [ref=e4]:
+        - /url: /
+        - generic [ref=e5]: J.E.A.P
+        - generic [ref=e6]: Jeen Eventz & Planners
+      - navigation "Main navigation" [ref=e7]:
+        - link "About" [ref=e8]:
+          - /url: /about
+          - text: About
+        - link "Services" [ref=e10]:
+          - /url: /services
+          - text: Services
+        - link "Clients" [ref=e11]:
+          - /url: /clients
+          - text: Clients
+        - link "Testimonials" [ref=e12]:
+          - /url: /testimonials
+          - text: Testimonials
+        - link "Contact" [ref=e13]:
+          - /url: /contact
+          - text: Contact
+        - link "Book Now" [ref=e14]:
+          - /url: /contact
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e20]: Our Story
+      - heading "Crafting Experiences That Live Forever" [level=1] [ref=e21]:
+        - text: Crafting Experiences
+        - text: That Live Forever
+      - paragraph [ref=e22]: Founded in Jaipur, Rajasthan, J.E.A.P was born from a passion for perfection and a vision to redefine what luxury event management could truly be.
+    - generic [ref=e25]:
+      - paragraph [ref=e26]: Our Philosophy
+      - heading "The Foundation of Excellence" [level=2] [ref=e27]
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]: "01"
+          - heading "Precision" [level=3] [ref=e31]
+          - paragraph [ref=e32]: Every detail is meticulously orchestrated. From the first meeting to the final curtain call, nothing is left to chance. Flawless execution is not a goal — it is our baseline.
+        - generic [ref=e33]:
+          - generic [ref=e34]: "02"
+          - heading "Vision" [level=3] [ref=e35]
+          - paragraph [ref=e36]: We transform venues into worlds and events into immersive experiences that transcend the ordinary, leaving impressions that echo long after the last guest departs.
+        - generic [ref=e37]:
+          - generic [ref=e38]: "03"
+          - heading "Excellence" [level=3] [ref=e39]
+          - paragraph [ref=e40]: Gold-standard quality is not our aspiration — it is our foundation, our promise, and the uncompromising standard we uphold in every project we are privileged to undertake.
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - paragraph [ref=e44]: Our Journey
+        - paragraph [ref=e45]: What began as a boutique event planning studio in Jaipur has grown into one of the region's most distinguished luxury event production companies. We built our reputation one extraordinary event at a time.
+        - paragraph [ref=e46]: Over the years, we have had the privilege of orchestrating award ceremonies, corporate galas, celebrity events, and international productions that have set new benchmarks for excellence across industries.
+        - paragraph [ref=e47]: Today, J.E.A.P stands as a symbol of prestige — trusted by industry leaders, celebrated brands, and discerning clients who demand nothing less than perfection.
+      - generic [ref=e49]:
+        - paragraph [ref=e50]: “We don't simply plan events. We architect memories that echo through time.”
+        - generic [ref=e53]: J.E.A.P
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]: 200+
+        - generic [ref=e58]: Events Produced
+      - generic [ref=e59]:
+        - generic [ref=e60]: 50+
+        - generic [ref=e61]: Awards & Honours
+      - generic [ref=e62]:
+        - generic [ref=e63]: 10+
+        - generic [ref=e64]: Years of Excellence
+      - generic [ref=e65]:
+        - generic [ref=e66]: 100%
+        - generic [ref=e67]: Client Satisfaction
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - paragraph [ref=e72]: What We Do
+        - heading "Areas of Expertise" [level=2] [ref=e73]
+        - paragraph [ref=e74]: From intimate luxury gatherings to grand international productions, our expertise spans the full spectrum of premium event management.
+        - link "View All Services →" [ref=e75]:
+          - /url: /services
+          - text: View All Services
+          - generic [ref=e76]: →
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - generic [ref=e80]: Award Ceremonies & Gala Nights
+        - listitem [ref=e81]:
+          - generic [ref=e83]: Corporate Events & Conferences
+        - listitem [ref=e84]:
+          - generic [ref=e86]: Celebrity Management & Appearances
+        - listitem [ref=e87]:
+          - generic [ref=e89]: Stage & Technical Production
+        - listitem [ref=e90]:
+          - generic [ref=e92]: Luxury Event Décor & Styling
+        - listitem [ref=e93]:
+          - generic [ref=e95]: Hosting, Emceeing & Coordination
+        - listitem [ref=e96]:
+          - generic [ref=e98]: Architectural Lighting Design
+        - listitem [ref=e99]:
+          - generic [ref=e101]: International & Multi-City Events
+    - generic [ref=e103]:
+      - heading "Ready to Begin?" [level=2] [ref=e104]
+      - paragraph [ref=e105]: Let's discuss your vision and create something truly extraordinary together.
+      - link "Book a Consultation" [ref=e106]:
+        - /url: /contact
+  - contentinfo [ref=e107]:
+    - generic [ref=e109]:
+      - generic [ref=e110]:
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - heading "J.E.A.P" [level=3] [ref=e113]
+            - paragraph [ref=e114]: Jeen Eventz and Planners
+          - paragraph [ref=e115]: Crafting prestigious experiences across award shows, corporate galas, luxury ceremonies, and world-class entertainment events.
+          - generic [ref=e116]:
+            - link "Instagram" [ref=e117]:
+              - /url: https://www.instagram.com/jeeneventzandplanners
+              - img [ref=e118]
+            - link "Facebook" [ref=e122]:
+              - /url: "#"
+              - img [ref=e123]
+            - link "X / Twitter" [ref=e125]:
+              - /url: "#"
+              - img [ref=e126]
+            - link "LinkedIn" [ref=e128]:
+              - /url: "#"
+              - img [ref=e129]
+            - link "YouTube" [ref=e133]:
+              - /url: "#"
+              - img [ref=e134]
+        - generic [ref=e137]:
+          - heading "Navigation" [level=4] [ref=e138]
+          - list [ref=e139]:
+            - listitem [ref=e140]:
+              - link "About" [ref=e141]:
+                - /url: /about
+                - text: About
+            - listitem [ref=e142]:
+              - link "Services" [ref=e143]:
+                - /url: /services
+                - text: Services
+            - listitem [ref=e144]:
+              - link "Clients" [ref=e145]:
+                - /url: /clients
+                - text: Clients
+            - listitem [ref=e146]:
+              - link "Testimonials" [ref=e147]:
+                - /url: /testimonials
+                - text: Testimonials
+            - listitem [ref=e148]:
+              - link "Contact" [ref=e149]:
+                - /url: /contact
+                - text: Contact
+        - generic [ref=e150]:
+          - heading "Get In Touch" [level=4] [ref=e151]
+          - list [ref=e152]:
+            - listitem [ref=e153]:
+              - img [ref=e154]
+              - generic [ref=e157]: hello@jeenevents.com
+            - listitem [ref=e158]:
+              - img [ref=e159]
+              - generic [ref=e161]: +91 98290-00000
+            - listitem [ref=e162]:
+              - img [ref=e163]
+              - generic [ref=e166]: Jaipur, Rajasthan, India
+      - generic [ref=e168]:
+        - paragraph [ref=e169]: © 2026 J.E.A.P — Jeen Eventz and Planners. All rights reserved.
+        - paragraph [ref=e170]: “Crafting Prestigious Experiences”
+  - button "Open Next.js Dev Tools" [ref=e176] [cursor=pointer]:
+    - img [ref=e177]
